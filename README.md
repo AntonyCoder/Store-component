@@ -1,1 +1,1 @@
-Portfolio filter
+Расположение товаров
